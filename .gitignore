@@ -1,0 +1,11 @@
+node_modules/
+dist/
+backend/uploads/
+backend/outputs/
+backend/.mongo/
+frontend/dist/
+.env
+*.log
+__pycache__/
+.venv/
+venv/
